@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empire Insight: Digital Intelligence, Securely Delivered</title>
+    <style>
+        /* CSS Styles Definition */
+        :root {
+            --primary-color: #0A3D62; /* Deep Blue (Professional, Trust) */
+            --accent-color: #FFC300; /* Gold/Bright Orange (Insight, Key Info) */
+            --text-light: #F5F5F5;
+            --text-dark: #333;
+            --bg-light: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar Style */
+        .navbar {
+            background-color: var(--primary-color);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-logo {
+            color: var(--text-light);
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+
+        .navbar-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .navbar-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section Style */
+        .hero {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+            padding: 100px 5%;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            color: #ccc;
+            margin-bottom: 40px;
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #FFD700;
+        }
+
+        /* General Content Section Style */
+        .section {
+            padding: 80px 5%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section h2::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 10px auto 0;
+        }
+
+        /* Services Section Style */
+        .services-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            flex: 1;
+            padding: 30px;
+            border: 1px solid #eee;
+            border-top: 5px solid var(--primary-color);
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            text-align: left;
+        }
+
+        .service-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+        
+        /* Contact Form Styles */
+        .contact-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+            padding: 30px;
+            background-color: var(--bg-light);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"],
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; 
+            font-size: 1em;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+        
+        .submit-button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 15px 25px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            background-color: #FFD700;
+        }
+        
+        /* Footer Style */
+        .footer {
+            background-color: #333;
+            color: var(--text-light);
+            text-align: center;
+            padding: 30px 5%;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="navbar-logo">Empire Insight</div>
+        <nav class="navbar-links">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#portal">Client Portal</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Empire Insight: Digital Intelligence, Securely Delivered</h1>
+        <p>In a world of data, we see what others miss—safely, securely, and in real time.</p>
+        <a href="#services" class="cta-button">Consult Our Intelligence Experts</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2>💡 About Empire Insight</h2>
+        <div style="max-width: 900px; margin: 0 auto; text-align: justify;">
+            <p>Empire Insight is a NYC-based firm providing **competitive intelligence, OSINT analysis, and digital risk assessments** to high-profile clients.</p>
+            <p>We don't just gather intelligence—**we protect it**. Our operations are built on enterprise-grade security, redundancy, and auditability, employing **strict network segmentation** between all user groups.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section" style="background-color: #f7f7f7;">
+        <h2>🔐 Core Services</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <h3>Competitive Intelligence</h3>
+                <p>Turning raw data into actionable business insight to maintain your market edge.</p>
+            </div>
+            <div class="service-card">
+                <h3>OSINT Analysis</h3>
+                <p>In-depth research and pattern recognition using open-source intelligence.</p>
+            </div>
+            <div class="service-card">
+                <h3>Digital Risk Assessment</h3>
+                <p>Identifying and mitigating potential vulnerabilities in your digital footprint.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portal" class="section">
+        <h2>🔒 Secure Client Portal</h2>
+        <p>Existing clients: Securely access your confidential intelligence reports and collaboration environment.</p>
+        <a href="#" class="cta-button" style="background-color: var(--primary-color); color: var(--text-light);">
+            Client Login
+        </a>
+        <p style="margin-top: 20px; font-size: 0.9em;">
+            *We also offer <a href="#" style="color: var(--primary-color);">**SecureDrop**</a> for secure, anonymous information submission.
+        </p>
+    </section>
+    
+    <section id="contact" class="section" style="background-color: #f7f7f7;">
+        <h2>✉️ Contact Us</h2>
+        <div class="contact-form-container">
+            <h3 style="color: var(--primary-color);">Connect with Our Intelligence Experts</h3>
+            <p>Please complete the form below. Our team will respond within one business day.</p>
+            
+            <form action="/submit-form" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Inquiry Subject:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="" disabled selected>Please select a subject</option>
+                        <option value="competitive-intel">Competitive Intelligence</option>
+                        <option value="osint-analysis">OSINT Services</option>
+                        <option value="risk-assessment">Digital Risk Assessment</option>
+                        <option value="general-inquiry">General Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Send Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Empire Insight. All Rights Reserved. | Digital Intelligence, Securely Delivered.</p>
+    </footer>
+
+</body>
+</html>
